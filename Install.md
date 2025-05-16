@@ -21,10 +21,11 @@ sudo apt install cpanminus
 `build-essential` → GCC, make, etc. (needed for compiling).  
 `cpanminus` → A lightweight CPAN installer.
 
-Run the following command to install `Mojolicious` and its Perl dependencies.
+Run the following command to install `Mojolicious`, `Carton` and its Perl dependencies.
 
 ```bash
 cpanm Mojolicious
+cpanm Carton
 ```
 
 And verify if it's the correct version with: `mojo version`.
