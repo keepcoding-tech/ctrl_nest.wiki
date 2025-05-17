@@ -1,4 +1,6 @@
-# Linux
+## Install Tools
+
+Run the following commands to install the necessary tools for downloading.
 
 <details><summary><strong>MacOS</strong></summary>
 
@@ -6,10 +8,6 @@ This documentation assumes that your MacOS system has `brew` installed and funct
 Check out the official [website](https://brew.sh) to learn how to install and use it.
 
 </details>
-
-## Install Tools
-
-Run the following commands to install the necessary tools for downloading.
 
 ```bash
 sudo apt update -y
