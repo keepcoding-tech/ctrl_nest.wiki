@@ -27,7 +27,7 @@ brew install git
 
 </details>
 
-## Install Mojo
+## Install Mojo & Carton
 
 Run the following commands to install the necessary tools for installing Mojolicious.
 
