@@ -101,6 +101,14 @@ sudo apt install -y \
   libpq-dev
 ```
 
+<details><summary><strong>MacOS</strong></summary>
+
+```bash
+brew install postgresql
+```
+
+</details>
+
 After the instalation, enable and start postgresql services.
 
 ```bash
@@ -108,11 +116,39 @@ sudo systemctl start postgresql
 sudo systemctl enable postgresql
 ```
 
+<details><summary><strong>MacOS</strong></summary>
+
+```bash
+brew services start postgresql
+```
+
+Check status:
+
+```bash
+brew services list
+```
+
+Initialize the default PostgreSQL database (Only needed if Homebrew didn't do it automatically.)
+
+```bash
+initdb /usr/local/var/postgres
+```
+
+</details>
+
 Switch to the postgres user and create a database/user for your app:
 
 ```bash
 sudo -u postgres psql
 ```
+
+<details><summary><strong>MacOS</strong></summary>
+
+```bash
+psql postgres
+```
+
+</details>
 
 ```sql
 -- Create a user with password
@@ -137,6 +173,14 @@ By default, local connections in `PostgreSQL` on Linux use peer authentication. 
 nano /etc/postgresql/16/main/pg_hba.conf
 ```
 
+<details><summary><strong>MacOS</strong></summary>
+
+```bash
+nano /opt/homebrew/var/postgres/pg_hba.conf
+```
+
+</details>
+
 2. Change this line:
 
 ```conf
@@ -149,14 +193,44 @@ to:
 local   all             all                                     md5
 ```
 
+<details><summary><strong>MacOS</strong></summary>
+
+```conf
+local   all             all                                     trust
+```
+
+to:
+
+```conf
+local   all             all                                     md5
+```
+
+</details>
+
 3. Restart PostgreSQL:
 
 ```bash
 sudo systemctl restart postgresql
 ```
 
+<details><summary><strong>MacOS</strong></summary>
+
+```bash
+brew services restart postgresql
+```
+
+</details>
+
 Now password-based login should work. Test the connection as your new user:
 
 ```bash
 psql -U keepie -d ctrl_nest
 ```
+
+<details><summary><strong>MacOS</strong></summary>
+
+```bash
+psql -U keepie -d ctrl_nest -h localhost
+```
+
+</details>
