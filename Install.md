@@ -91,3 +91,72 @@ brew install nodejs
 And verify the version with `node -v` and `npm -v`.
 
 ## Install PostgreSQL
+
+Run the following commands to install `PostgreSQL` and it's dependencies.
+
+```bash
+sudo apt install -y \
+  postgresql \
+  postgresql-contrib \
+  libpq-dev
+```
+
+After the instalation, enable and start postgresql services.
+
+```bash
+sudo systemctl start postgresql
+sudo systemctl enable postgresql
+```
+
+Switch to the postgres user and create a database/user for your app:
+
+```bash
+sudo -u postgres psql
+```
+
+```sql
+-- Create a user with password
+CREATE USER keepie WITH PASSWORD 'mypassword';
+
+-- Create a database owned by the new user
+CREATE DATABASE ctrl_nest OWNER keepie;
+
+-- Grant all privileges
+GRANT ALL PRIVILEGES ON DATABASE ctrl_nest TO keepie;
+```
+
+Then type `\q` to exit psql. Exit back to root user: `exit`
+
+### ⚠︎ `psql` authentication
+
+By default, local connections in `PostgreSQL` on Linux use peer authentication. To allow password login for your user:
+
+1. Edit the `pg_hba.conf` file:
+
+```bash
+nano /etc/postgresql/16/main/pg_hba.conf
+```
+
+2. Change this line:
+
+```conf
+local   all             all                                     peer
+```
+
+to:
+
+```conf
+local   all             all                                     md5
+```
+
+3. Restart PostgreSQL:
+
+```bash
+sudo systemctl restart postgresql
+```
+
+Now password-based login should work. Test the connection as your new user:
+
+```bash
+psql -U keepie -d ctrl_nest
+```
