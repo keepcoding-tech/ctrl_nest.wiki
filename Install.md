@@ -176,7 +176,7 @@ nano /etc/postgresql/16/main/pg_hba.conf
 <details><summary><strong>MacOS</strong></summary>
 
 ```bash
-nano /opt/homebrew/var/postgres/pg_hba.conf
+nano /opt/homebrew/var/postgresql@16/pg_hba.conf
 ```
 
 </details>
