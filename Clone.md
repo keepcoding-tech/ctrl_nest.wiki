@@ -1,18 +1,20 @@
-This page documents the instructions for cloning and installing the program and is heavily reading on the prevues page [install](https://github.com/keepcoding-tech/ctrl_nest/wiki).. so go back if you didn't followed those steps.
+This page walks you through cloning and setting up the project. 
+
+If you haven't already danced through the [Install Tools](https://github.com/keepcoding-tech/ctrl_nest/wiki) steps, please shimmy back and make sure you're all caught up - this guide assumes you're ready to roll.
 
 ## Clone Repository
 
-Go to a place with user permissions on your local machine and run this command:
+Find yourself a directory — somewhere you’ve got write permissions — and clone away:
 
 ```bash
 git clone https://github.com/keepcoding-tech/ctrl_nest.git
 ```
 
-This will clone the repository locally.
+Voilà! You've now summoned the code onto your machine.
 
-## Setup ENV Variables
+## Set ENV Variables
 
-Open the `.bashrc` file and insert the following variables at the end of it:
+Open up your `.bashrc` (or `.zshrc`, depending on your shell flavor), and tack this on the end:
 
 ```bash
 # === CtrlNest ==========================================================
@@ -28,27 +30,38 @@ export DBI_PASS="mypass"
 # =======================================================================
 ```
 
-After that, source the file with: `source .bashrc`
+Then reload your shell config:
+
+```bash
+source ~/.bashrc
+```
+
+or
+
+```bash
+source ~/.zshrc
+```
 
 ## Install Dependencies
 
-Go inside the repository and install all the CPAN modules using this command:
+From inside the project folder (`cd ctrl_nest`), run:
 
 ```bash
 carton install
 ```
 
-This can take a while, but you only have to run this once.
+Grab a coffee — this may take a while, but you only need to run this once.
 
-After all the modules are installed, any command that uses those modules will begin with `carton exec`
+> From now on, when running any commands that use those dependencies, prefix with: `carton exec`
 
-## Deploy Schema
+## Deploy the Schema
 
-Using the `script/db_handler.pl` file, run the following command to install the schema on your local database.
+This command will create all the tables needed to bring the app to life:
 
 ```bash
 carton exec -- perl script/db_handler.pl install
 ```
 
-This will create all the tables needed to run the program.
+Assuming your PostgreSQL is set up properly (go back if it’s not), this will do the trick.
 
+And that's it — Happy coding!
