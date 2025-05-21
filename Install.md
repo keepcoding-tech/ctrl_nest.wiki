@@ -152,7 +152,7 @@ psql postgres
 
 ```sql
 -- Create a user with password
-CREATE USER myuser WITH PASSWORD 'mypassword';
+CREATE USER myuser WITH PASSWORD 'mypass';
 
 -- Create a database owned by the new user
 CREATE DATABASE mydb OWNER myuser;
