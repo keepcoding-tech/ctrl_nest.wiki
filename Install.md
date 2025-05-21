@@ -152,13 +152,13 @@ psql postgres
 
 ```sql
 -- Create a user with password
-CREATE USER keepie WITH PASSWORD 'mypassword';
+CREATE USER myuser WITH PASSWORD 'mypassword';
 
 -- Create a database owned by the new user
-CREATE DATABASE ctrl_nest OWNER keepie;
+CREATE DATABASE mydb OWNER myuser;
 
 -- Grant all privileges
-GRANT ALL PRIVILEGES ON DATABASE ctrl_nest TO keepie;
+GRANT ALL PRIVILEGES ON DATABASE mydb TO myuser;
 ```
 
 Then type `\q` to exit psql. Exit back to root user: `exit`
