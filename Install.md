@@ -224,13 +224,5 @@ brew services restart postgresql
 Now password-based login should work. Test the connection as your new user:
 
 ```bash
-psql -U keepie -d ctrl_nest
+psql -U myuser -d mydb
 ```
-
-<details><summary><strong>MacOS</strong></summary>
-
-```bash
-psql -U keepie -d ctrl_nest -h localhost
-```
-
-</details>
