@@ -10,6 +10,7 @@ Contributing
 
 - [Pull Request][pull-request]
 - [Issue][issue]
+- [Code Practices][code-practices]
 - [Perltidy][perltidy]
 
 [home]: https://github.com/keepcoding-tech/ctrl_nest/wiki
@@ -17,4 +18,5 @@ Contributing
 [clone-repo]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Clone
 [pull-request]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Pull-Request
 [issue]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Issue
+[code]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Code-Practices
 [perltidy]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Perltidy
