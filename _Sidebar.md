@@ -8,9 +8,13 @@ Instalation
 
 Contributing
 
+- [Pull Request][pull-request]
+- [Issue][issue]
 - [Perltidy][perltidy]
 
 [home]: https://github.com/keepcoding-tech/ctrl_nest/wiki
 [install-tools]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Install-Tools
 [clone-repo]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Clone
+[pull-request]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Pull-Request
+[issue]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Issue
 [perltidy]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Perltidy
