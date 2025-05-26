@@ -1,4 +1,4 @@
-> Opening a good issue helps everyone understand, reproduce, and fix bugs or implement features quickly and efficiently.
+> Opening a good issue helps everyone understand, reproduce, and fix bugs or implement features quickly and efficiently. Please follow these guidelines when reporting a problem, requesting a feature, or asking a question.
 
 ## Before You Open an Issue
 
