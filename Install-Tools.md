@@ -247,4 +247,16 @@ Now you should be able to connect using:
 psql -U myuser -d mydb
 ```
 
+### ✅ Fix: Symlink `postmaster` to `postgres`
+
+We're using `Test::PostgreSQL`, which expects a `postmaster` binary, but starting with ***PostgreSQL 8.0***, the binary was renamed to `postgres`. 
+
+To satisfy this dependency, you can create a symbolic link:
+
+```bash
+sudo ln -s /usr/lib/postgresql/16/bin/postgres /usr/lib/postgresql/16/bin/postmaster
+```
+
+This allows any tool or process looking for `postmaster` to transparently use the `postgres` binary instead.
+
 Give yourself a high five — the stack’s alive. 🐫✨
