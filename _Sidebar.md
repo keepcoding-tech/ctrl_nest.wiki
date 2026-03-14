@@ -16,9 +16,9 @@ Contributing
 Design Patterns
 
 - [MVC][model-view-controller]
-- [Controller][model-view-controller]
-- [Model][model-view-controller]
-- [View][model-view-controller]
+- [Controller][controller]
+- [Model][model]
+- [View][view]
 
 [home]: https://github.com/keepcoding-tech/ctrl_nest/wiki
 [install-tools]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Install-Tools
@@ -28,3 +28,6 @@ Design Patterns
 [code-practices]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Code-Practices
 [perltidy]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Perltidy
 [model-view-controller]: https://github.com/keepcoding-tech/ctrl_nest/wiki/MVC
+[controller]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Controller
+[model]: https://github.com/keepcoding-tech/ctrl_nest/wiki/Model
+[view]: https://github.com/keepcoding-tech/ctrl_nest/wiki/View
