@@ -142,7 +142,11 @@ sub validate {
   } if length($param2) >= PARAM_MAX_LENGTH;
 
   return {
-    status => SUCCESS
+    status => SUCCESS,
+    data => { 
+      param1 => $param1, 
+      param2 => $param2 
+    }
   };
 }
 
@@ -152,6 +156,28 @@ sub validate {
 ```
 
 ---
+
+## Return Type
+
+Validators should only return two types:
+
+Fail:
+
+```perl
+return {
+  status => INVALID,
+  error => 'Error message as string'
+}
+```
+
+Success:
+
+```perl
+return {
+  status => SUCCESS,
+  data => $validated_obj # or 'undef' if not applicable
+}
+```
 
 ## Validator Responsibilities
 
